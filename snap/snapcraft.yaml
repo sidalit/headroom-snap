@@ -5,22 +5,24 @@ title: Headroom
 icon: snap/gui/headroom.png
 summary: Local context-compression proxy and MCP server for AI applications
 description: |
-  Headroom compresses prompts and tool output before forwarding requests
-  to your LLM provider. It includes an HTTP proxy, MCP server, code-aware
+  Headroom compresses prompts and tool output before forwarding requests to
+  your LLM provider. It includes an HTTP proxy, MCP server, code-aware
   compression and AWS Bedrock support.
 
-  **Examples**
+  **Getting started**
+
+  Start the proxy or the MCP server:
 
      headroom proxy --port 8787
      headroom mcp serve
+
+  To see the options of the cache tool:
+
      headroom.cache-ttl --help
 
-  **File access**
+  **Access**
 
-  Headroom can use files in your home directory. To also use USB drives
-  and other removable media (/media, /mnt), run:
-
-     sudo snap connect headroom:removable-media
+  Headroom can use files in your home directory.
 license: Apache-2.0
 grade: stable
 confinement: strict
